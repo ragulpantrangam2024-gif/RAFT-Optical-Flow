@@ -1,0 +1,22 @@
+Dataset: Sintel
+Device: cpu
+Original resolution: 1024 x 436
+Feature resolution: 128 x 55
+Number of update iterations: 5
+Initial flow: Zero
+Update type: Controlled synthetic displacement increments
+
+ITERATION RESULTS
+Iteration 1: Mean magnitude = 0.24019460, Maximum magnitude = 0.36618981
+Iteration 2: Mean magnitude = 0.53615016, Maximum magnitude = 0.79055542
+Iteration 3: Mean magnitude = 0.88866287, Maximum magnitude = 1.27312696
+Iteration 4: Mean magnitude = 1.29822183, Maximum magnitude = 1.81392097
+Iteration 5: Mean magnitude = 1.76514757, Maximum magnitude = 2.41295528
+
+FINAL VALIDATION
+Coordinate identity valid: True
+Coordinate flow difference: 0.0000000000
+Expected flow difference: 0.0000039339
+
+Status: Coordinate update and flow calculation validated.
+Note: Synthetic updates are used; these are not learned optical flow predictions.

@@ -1,0 +1,22 @@
+Dataset: KITTI
+Device: cpu
+Original resolution: 1242 x 375
+Feature resolution: 156 x 47
+Number of update iterations: 5
+Initial flow: Zero
+Update type: Controlled synthetic displacement increments
+
+ITERATION RESULTS
+Iteration 1: Mean magnitude = 0.24036969, Maximum magnitude = 0.36619294
+Iteration 2: Mean magnitude = 0.53649741, Maximum magnitude = 0.79056168
+Iteration 3: Mean magnitude = 0.88918066, Maximum magnitude = 1.27313316
+Iteration 4: Mean magnitude = 1.29890847, Maximum magnitude = 1.81392729
+Iteration 5: Mean magnitude = 1.76600134, Maximum magnitude = 2.41296482
+
+FINAL VALIDATION
+Coordinate identity valid: True
+Coordinate flow difference: 0.0000000000
+Expected flow difference: 0.0000075102
+
+Status: Coordinate update and flow calculation validated.
+Note: Synthetic updates are used; these are not learned optical flow predictions.
