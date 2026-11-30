@@ -1,0 +1,44 @@
+Dataset: Sintel
+Device: cpu
+Input image 1: (436, 1024, 3)
+Feature map 1: (1, 256, 55, 128)
+Feature map 2: (1, 256, 55, 128)
+Feature channels: 256
+
+ALL-PAIRS CORRELATION
+Base correlation shape: (1, 55, 128, 55, 128)
+Total correlation values: 49,561,600
+Correlation scaling: 1/sqrt(256)
+
+CORRELATION PYRAMID
+Level: 0
+Shape: (1, 55, 128, 55, 128)
+Minimum: -1.32463777
+Maximum: 47.31242752
+Mean: 1.51045799
+Standard deviation: 1.30668879
+
+Level: 1
+Shape: (1, 55, 128, 27, 64)
+Minimum: -0.61701608
+Maximum: 32.86222839
+Mean: 1.51705897
+Standard deviation: 1.23875225
+
+Level: 2
+Shape: (1, 55, 128, 13, 32)
+Minimum: -0.45968330
+Maximum: 18.87245560
+Mean: 1.53216612
+Standard deviation: 1.17574382
+
+Level: 3
+Shape: (1, 55, 128, 6, 16)
+Minimum: -0.29840639
+Maximum: 13.72094345
+Mean: 1.57315373
+Standard deviation: 1.13039756
+
+Pyramid levels: 4
+Status: All-pairs correlation and pyramid generated successfully.
+Note: Full correlation tensors are not saved to avoid large files.

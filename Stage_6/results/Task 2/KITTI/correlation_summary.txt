@@ -1,0 +1,44 @@
+Dataset: KITTI
+Device: cpu
+Input image 1: (375, 1242, 3)
+Feature map 1: (1, 256, 47, 156)
+Feature map 2: (1, 256, 47, 156)
+Feature channels: 256
+
+ALL-PAIRS CORRELATION
+Base correlation shape: (1, 47, 156, 47, 156)
+Total correlation values: 53,758,224
+Correlation scaling: 1/sqrt(256)
+
+CORRELATION PYRAMID
+Level: 0
+Shape: (1, 47, 156, 47, 156)
+Minimum: -1.11438954
+Maximum: 26.17958832
+Mean: 1.58201027
+Standard deviation: 1.05545723
+
+Level: 1
+Shape: (1, 47, 156, 23, 78)
+Minimum: -0.08674642
+Maximum: 16.86265182
+Mean: 1.58370924
+Standard deviation: 0.96099442
+
+Level: 2
+Shape: (1, 47, 156, 11, 39)
+Minimum: -0.05222576
+Maximum: 11.41304874
+Mean: 1.59596801
+Standard deviation: 0.90290868
+
+Level: 3
+Shape: (1, 47, 156, 5, 19)
+Minimum: 0.04043872
+Maximum: 9.28397751
+Mean: 1.61440623
+Standard deviation: 0.85119736
+
+Pyramid levels: 4
+Status: All-pairs correlation and pyramid generated successfully.
+Note: Full correlation tensors are not saved to avoid large files.
