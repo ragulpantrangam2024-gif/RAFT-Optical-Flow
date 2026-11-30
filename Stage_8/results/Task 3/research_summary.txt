@@ -1,0 +1,49 @@
+STAGE 8 – TASK 3
+Multi-Sequence Resolution Benchmarking of Pretrained RAFT
+======================================================================
+
+Sequences selected: ['alley_1', 'ambush_2', 'ambush_4', 'bamboo_1', 'market_2']
+Number of evaluated image pairs: 10
+CPU threads: 4
+RAFT recurrent updates: 12
+
+AGGREGATE RESULTS
+----------------------------------------------------------------------
+100_percent     | Runtime: 9.9928 s | Weighted EPE: 1.077502 px | Median EPE: 0.116139 px
+75_percent      | Runtime: 5.4508 s | Weighted EPE: 1.263436 px | Median EPE: 0.160128 px
+50_percent      | Runtime: 2.6440 s | Weighted EPE: 2.297614 px | Median EPE: 0.266095 px
+
+FASTEST CONFIGURATION
+50_percent
+Runtime: 2.6440 seconds
+
+MOST ACCURATE CONFIGURATION
+100_percent
+Weighted EPE: 1.077502
+
+SEQUENCE-LEVEL RESULTS
+----------------------------------------------------------------------
+alley_1      | 100_percent     | EPE: 0.123256 px | Runtime: 9.2951 s
+ambush_2     | 100_percent     | EPE: 2.559725 px | Runtime: 11.0552 s
+ambush_4     | 100_percent     | EPE: 2.057235 px | Runtime: 9.2353 s
+bamboo_1     | 100_percent     | EPE: 0.186797 px | Runtime: 9.2670 s
+market_2     | 100_percent     | EPE: 0.460372 px | Runtime: 11.1114 s
+alley_1      | 75_percent      | EPE: 0.157888 px | Runtime: 5.1408 s
+ambush_2     | 75_percent      | EPE: 3.270271 px | Runtime: 6.1074 s
+ambush_4     | 75_percent      | EPE: 2.083138 px | Runtime: 5.1463 s
+bamboo_1     | 75_percent      | EPE: 0.246755 px | Runtime: 5.4615 s
+market_2     | 75_percent      | EPE: 0.559156 px | Runtime: 5.3979 s
+alley_1      | 50_percent      | EPE: 0.252489 px | Runtime: 2.3659 s
+ambush_2     | 50_percent      | EPE: 5.928062 px | Runtime: 2.7336 s
+ambush_4     | 50_percent      | EPE: 4.164881 px | Runtime: 2.4146 s
+bamboo_1     | 50_percent      | EPE: 0.390068 px | Runtime: 2.6567 s
+market_2     | 50_percent      | EPE: 0.752330 px | Runtime: 3.0493 s
+
+RESEARCH NOTE
+----------------------------------------------------------------------
+Results are based on the selected Sintel training sequences
+and evaluated image transitions. They should not be treated
+as official Sintel benchmark test results.
+
+The weighted EPE is calculated across valid ground-truth
+pixels from all evaluated image pairs.

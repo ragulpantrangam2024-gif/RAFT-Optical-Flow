@@ -1,0 +1,17 @@
+STAGE 8 – TASK 3
+Multi-Sequence Resolution Benchmarking
+=================================================================
+Operating system: Windows-10-10.0.19045-SP0
+Processor: Intel64 Family 6 Model 142 Stepping 9, GenuineIntel
+Logical CPU count: 4
+PyTorch version: 2.15.0+cpu
+Torchvision version: 0.29.2+cpu
+CUDA available: False
+Execution device: cpu
+CPU threads: 4
+RAFT recurrent updates: 12
+Sequences: ['alley_1', 'ambush_2', 'ambush_4', 'bamboo_1', 'market_2']
+Resolution settings: {'100_percent': 1.0, '75_percent': 0.75, '50_percent': 0.5}
+Pairs per sequence: 2
+Warm-up runs: 1
+Timed repetitions: 2
