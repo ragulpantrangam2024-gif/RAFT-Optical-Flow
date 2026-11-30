@@ -1,0 +1,15 @@
+STAGE 8 – TASK 2
+RAFT Iteration Analysis and Speed–Accuracy Trade-off
+=================================================================
+Operating system: Windows-10-10.0.19045-SP0
+Processor: Intel64 Family 6 Model 142 Stepping 9, GenuineIntel
+Logical CPU count: 4
+PyTorch version: 2.15.0+cpu
+Torchvision version: 0.29.2+cpu
+CUDA available: False
+Execution device: cpu
+CPU threads: 4
+Inter-op threads: 2
+Iteration counts: [1, 2, 4, 6, 8, 12]
+Warm-up runs: 1
+Timed repetitions: 2

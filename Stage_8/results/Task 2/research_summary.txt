@@ -1,0 +1,31 @@
+STAGE 8 – TASK 2
+RAFT Iteration Analysis and Speed–Accuracy Trade-off
+=================================================================
+
+Dataset: MPI-Sintel alley_1
+Image pair: frame_0001.png -> frame_0002.png
+Model: Pretrained RAFT Large C_T_SKHT_V2
+CPU threads: 4
+
+EXPERIMENT RESULTS
+-----------------------------------------------------------------
+Updates:  1 | Runtime: 4.4488 s | Mean EPE: 0.254335 px | Median EPE: 0.149103 px
+Updates:  2 | Runtime: 3.8255 s | Mean EPE: 0.174072 px | Median EPE: 0.080515 px
+Updates:  4 | Runtime: 4.8666 s | Mean EPE: 0.137201 px | Median EPE: 0.054226 px
+Updates:  6 | Runtime: 6.4183 s | Mean EPE: 0.126054 px | Median EPE: 0.045549 px
+Updates:  8 | Runtime: 7.3780 s | Mean EPE: 0.123341 px | Median EPE: 0.042928 px
+Updates: 12 | Runtime: 9.2697 s | Mean EPE: 0.121856 px | Median EPE: 0.039741 px
+
+FASTEST CONFIGURATION
+2 updates
+Runtime: 3.8255 seconds
+
+MOST ACCURATE CONFIGURATION
+12 updates
+Mean EPE: 0.121856 pixels
+
+Interpretation:
+The experiment evaluates how recurrent refinement affects
+runtime and endpoint error on one Sintel image transition.
+The results should not be generalized to all sequences
+without additional multi-sequence evaluation.
