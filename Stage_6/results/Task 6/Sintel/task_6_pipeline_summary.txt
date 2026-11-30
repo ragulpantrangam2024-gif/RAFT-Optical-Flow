@@ -1,0 +1,42 @@
+STAGE 6 - TASK 6: COMPLETE RAFT PIPELINE
+=======================================================
+Dataset: Sintel
+Device: cpu
+Input resolution: 1024 x 436
+Number of recurrent iterations: 5
+Model parameters: 3,650,880
+
+ARCHITECTURE
+Feature Encoder: 256 channels
+Context Encoder: 128 hidden + 128 context channels
+All-Pairs Correlation: 4-level pyramid
+Correlation Lookup: 324 channels
+Motion Encoder: correlation and flow features
+Recurrent Unit: ConvGRU
+Flow Head: 2-channel flow update
+
+ITERATION STATISTICS
+Iteration 1: Feature mean=0.05248000, Feature max=0.16472666, Update mean=0.05247999, Full mean=0.39610586, Full max=1.28540397
+Iteration 2: Feature mean=0.09215052, Feature max=0.30458474, Update mean=0.04122085, Full mean=0.70665509, Full max=2.38426447
+Iteration 3: Feature mean=0.12809660, Feature max=0.42589051, Update mean=0.03795858, Full mean=0.99358541, Full max=3.34216070
+Iteration 4: Feature mean=0.16297372, Feature max=0.55253464, Update mean=0.03670256, Full mean=1.27316391, Full max=4.36757469
+Iteration 5: Feature mean=0.19764836, Feature max=0.69389129, Update mean=0.03621054, Full mean=1.55068493, Full max=5.48834515
+
+FINAL OUTPUT
+Flow shape: (436, 1024, 2)
+Mean magnitude: 1.55068493
+Maximum magnitude: 5.48834515
+All values finite: True
+
+VALIDATION
+Expected image dimensions: (436, 1024, 2)
+Actual flow dimensions: (436, 1024, 2)
+Iteration count correct: True
+
+STATUS: PIPELINE EXECUTED SUCCESSFULLY
+
+IMPORTANT NOTES:
+The feature encoder uses the Task 1 checkpoint.
+The context encoder and update block are randomly initialized.
+The predictions are architectural demonstrations.
+They are not trained or benchmark-quality optical flow results.
