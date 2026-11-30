@@ -1,0 +1,15 @@
+STAGE 6 TASK 1 - RAFT FEATURE ENCODER
+
+Architecture: RAFT BasicEncoder-style implementation
+Device: cpu
+Output channels: 256
+Total parameters: 530,880
+Normalization: InstanceNorm2d
+Residual stages: 64, 96, 128 channels
+Spatial downsampling: approximately 8x
+Shared weights: Yes
+Pretrained weights: No
+Initialization: Random
+
+Datasets tested: KITTI and MPI-Sintel
+Status: Feature extraction and shape validation completed

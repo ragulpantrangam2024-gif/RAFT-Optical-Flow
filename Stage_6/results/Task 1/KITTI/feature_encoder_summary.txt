@@ -1,0 +1,12 @@
+Dataset: KITTI
+Feature map 1 shape: (256, 47, 156)
+Feature map 2 shape: (256, 47, 156)
+Number of feature channels: 256
+Feature map 1 mean: 0.05182806
+Feature map 1 std: 0.56960493
+Feature map 2 mean: 0.05175667
+Feature map 2 std: 0.56808734
+Feature map 1 min: -4.11506176
+Feature map 1 max: 5.48662186
+Feature map 2 min: -4.38131046
+Feature map 2 max: 4.45814133

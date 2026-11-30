@@ -1,0 +1,12 @@
+Dataset: Sintel
+Feature map 1 shape: (256, 55, 128)
+Feature map 2 shape: (256, 55, 128)
+Number of feature channels: 256
+Feature map 1 mean: 0.04917751
+Feature map 1 std: 0.57217401
+Feature map 2 mean: 0.04934395
+Feature map 2 std: 0.57118511
+Feature map 1 min: -5.28970385
+Feature map 1 max: 5.27372742
+Feature map 2 min: -5.13747454
+Feature map 2 max: 5.69282341
