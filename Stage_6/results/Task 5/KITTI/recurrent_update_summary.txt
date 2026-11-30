@@ -1,0 +1,23 @@
+Dataset: KITTI
+Device: cpu
+Original resolution: 1242 x 375
+Feature encoder channels: 256
+Hidden channels: 128
+Context channels: 128
+Correlation channels: 324
+Recurrent iterations: 5
+
+ITERATION RESULTS
+Iteration 1: Mean flow = 0.05309428, Max flow = 0.16684251, Mean update = 0.05309426
+Iteration 2: Mean flow = 0.09233429, Max flow = 0.28395411, Mean update = 0.04099730
+Iteration 3: Mean flow = 0.12716353, Max flow = 0.40131751, Mean update = 0.03707123
+Iteration 4: Mean flow = 0.16068247, Max flow = 0.51698774, Mean update = 0.03548271
+Iteration 5: Mean flow = 0.19386883, Max flow = 0.62403661, Mean update = 0.03478757
+
+Final flow shape: (375, 1242, 2)
+Final mean magnitude: 1.51878512
+Final maximum magnitude: 4.90307188
+
+Status: Recurrent update block executed successfully.
+Note: Update block weights are randomly initialized.
+Note: Predictions are architectural demonstrations, not trained optical flow results.

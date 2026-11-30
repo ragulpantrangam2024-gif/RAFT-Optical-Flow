@@ -1,0 +1,23 @@
+Dataset: Sintel
+Device: cpu
+Original resolution: 1024 x 436
+Feature encoder channels: 256
+Hidden channels: 128
+Context channels: 128
+Correlation channels: 324
+Recurrent iterations: 5
+
+ITERATION RESULTS
+Iteration 1: Mean flow = 0.05248000, Max flow = 0.16472666, Mean update = 0.05247999
+Iteration 2: Mean flow = 0.09215052, Max flow = 0.30458474, Mean update = 0.04122085
+Iteration 3: Mean flow = 0.12809660, Max flow = 0.42589051, Mean update = 0.03795858
+Iteration 4: Mean flow = 0.16297372, Max flow = 0.55253464, Mean update = 0.03670256
+Iteration 5: Mean flow = 0.19764836, Max flow = 0.69389129, Mean update = 0.03621054
+
+Final flow shape: (436, 1024, 2)
+Final mean magnitude: 1.55068493
+Final maximum magnitude: 5.48834515
+
+Status: Recurrent update block executed successfully.
+Note: Update block weights are randomly initialized.
+Note: Predictions are architectural demonstrations, not trained optical flow results.
