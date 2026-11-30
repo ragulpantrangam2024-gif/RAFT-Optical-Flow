@@ -1,0 +1,46 @@
+STAGE 8 – TASK 5
+Optical Flow Prediction Stability and Temporal Consistency
+======================================================================
+
+EXPERIMENT CONFIGURATION
+----------------------------------------------------------------------
+Sequences: alley_1, ambush_2, ambush_4, bamboo_1, market_2
+Pairs per sequence: 5
+Total image pairs: 25
+Temporal comparisons: 20
+RAFT recurrent updates: 12
+
+OVERALL RESULTS
+----------------------------------------------------------------------
+Mean per-pair EPE: 3.240647 pixels
+Median per-pair EPE: 0.809835 pixels
+Standard deviation of pair EPE: 7.177318
+Mean temporal change EPE: 4.557467 pixels
+Median temporal change EPE: 0.883995 pixels
+
+SEQUENCE-LEVEL RESULTS
+----------------------------------------------------------------------
+alley_1      | Mean EPE: 0.133774 | Pair EPE std: 0.009973 | Temporal change EPE: 0.133067
+ambush_2     | Mean EPE: 3.064964 | Pair EPE std: 0.758124 | Temporal change EPE: 4.185097
+ambush_4     | Mean EPE: 12.113063 | Pair EPE std: 12.361086 | Temporal change EPE: 17.236700
+bamboo_1     | Mean EPE: 0.191344 | Pair EPE std: 0.010395 | Temporal change EPE: 0.195000
+market_2     | Mean EPE: 0.700091 | Pair EPE std: 0.205233 | Temporal change EPE: 1.037471
+
+INTERPRETATION
+----------------------------------------------------------------------
+Pair EPE measures the accuracy of individual frame transitions.
+Pair EPE standard deviation describes variation between the
+selected transition-level mean errors.
+
+Temporal change EPE compares the predicted change in flow
+against the ground-truth change in flow, after warping the
+next flow field into the current frame coordinates.
+
+A lower temporal change EPE indicates better agreement with
+the ground-truth motion changes between consecutive transitions.
+
+This metric is not a pure smoothness score. Real objects can
+accelerate, decelerate, or change direction between frames.
+
+Only five selected transitions per sequence were evaluated.
+Results should not be generalized to the complete Sintel dataset.

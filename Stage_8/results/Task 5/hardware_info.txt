@@ -1,0 +1,17 @@
+STAGE 8 – TASK 5
+Optical Flow Prediction Stability and Temporal Consistency
+======================================================================
+Operating system: Windows-10-10.0.19045-SP0
+Processor: Intel64 Family 6 Model 142 Stepping 9, GenuineIntel
+Logical CPU count: 4 configured threads
+PyTorch version: 2.15.0+cpu
+Torchvision version: 0.29.2+cpu
+OpenCV version: 4.10.0
+CUDA available: False
+Device: cpu
+CPU threads: 4
+Sequences: ['alley_1', 'ambush_2', 'ambush_4', 'bamboo_1', 'market_2']
+Pairs per sequence: 5
+Recurrent updates: 12
+Resolution: 100%
+Inference mode: torch.inference_mode()
