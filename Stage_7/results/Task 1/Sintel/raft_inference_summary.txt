@@ -1,0 +1,28 @@
+STAGE 7 - TASK 1: PRETRAINED RAFT INFERENCE
+=======================================================
+Dataset: Sintel
+Model: RAFT Large
+Weights: Raft_Large_Weights.C_T_SKHT_V2
+Device: cpu
+Original resolution: 1024 x 436
+Padded resolution: 1024 x 440
+Padding right: 0
+Padding bottom: 4
+Flow prediction count: 12
+Inference time: 11.965033 seconds
+
+FINAL FLOW RESULTS
+Flow shape: (436, 1024, 2)
+Mean magnitude: 2.81416535
+Median magnitude: 1.56727934
+Maximum magnitude: 8.10645962
+Mean horizontal flow: -2.75589752
+Mean vertical flow: 0.18755515
+
+VALIDATION
+Expected shape: (436, 1024, 2)
+Actual shape: (436, 1024, 2)
+All values finite: True
+Positive inference time: True
+
+STATUS: PRETRAINED RAFT INFERENCE COMPLETED

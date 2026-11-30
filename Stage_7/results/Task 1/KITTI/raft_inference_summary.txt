@@ -1,0 +1,28 @@
+STAGE 7 - TASK 1: PRETRAINED RAFT INFERENCE
+=======================================================
+Dataset: KITTI
+Model: RAFT Large
+Weights: Raft_Large_Weights.C_T_SKHT_V2
+Device: cpu
+Original resolution: 1242 x 375
+Padded resolution: 1248 x 376
+Padding right: 6
+Padding bottom: 1
+Flow prediction count: 12
+Inference time: 12.559353 seconds
+
+FINAL FLOW RESULTS
+Flow shape: (375, 1242, 2)
+Mean magnitude: 55.37514496
+Median magnitude: 35.39330292
+Maximum magnitude: 329.89352417
+Mean horizontal flow: 12.68676853
+Mean vertical flow: 11.01483345
+
+VALIDATION
+Expected shape: (375, 1242, 2)
+Actual shape: (375, 1242, 2)
+All values finite: True
+Positive inference time: True
+
+STATUS: PRETRAINED RAFT INFERENCE COMPLETED
