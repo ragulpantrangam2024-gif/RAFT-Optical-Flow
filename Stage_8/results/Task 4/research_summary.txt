@@ -1,0 +1,42 @@
+STAGE 8 – TASK 4
+CPU Memory Profiling and Inference Resource Optimization
+======================================================================
+
+MODEL LOADING
+----------------------------------------------------------------------
+RSS before loading: 324.96 MB
+RSS after loading: 363.46 MB
+RSS change during loading: 38.50 MB
+Model parameters: 5,257,536
+
+INFERENCE BENCHMARKS
+----------------------------------------------------------------------
+100_percent     | Updates: 12 | Runtime: 9.325 s | Peak RSS: 1028.19 MB | Additional RSS: 298.78 MB | Mean EPE: 0.121856 px
+75_percent      | Updates: 12 | Runtime: 5.090 s | Peak RSS: 646.12 MB | Additional RSS: 117.15 MB | Mean EPE: 0.157596 px
+50_percent      | Updates: 12 | Runtime: 2.306 s | Peak RSS: 497.00 MB | Additional RSS: 34.42 MB | Mean EPE: 0.230871 px
+100_percent     | Updates:  4 | Runtime: 4.808 s | Peak RSS: 1069.17 MB | Additional RSS: 337.97 MB | Mean EPE: 0.137201 px
+100_percent     | Updates:  8 | Runtime: 7.151 s | Peak RSS: 1091.39 MB | Additional RSS: 347.54 MB | Mean EPE: 0.123341 px
+100_percent     | Updates: 12 | Runtime: 9.134 s | Peak RSS: 1084.12 MB | Additional RSS: 323.02 MB | Mean EPE: 0.121856 px
+
+FASTEST CONFIGURATION
+50_percent, 12 updates
+Runtime: 2.306 seconds
+
+LOWEST ADDITIONAL PEAK MEMORY
+50_percent, 12 updates
+Additional peak RSS: 34.42 MB
+
+HIGHEST ADDITIONAL PEAK MEMORY
+100_percent, 8 updates
+Additional peak RSS: 347.54 MB
+
+METHODOLOGICAL NOTE
+----------------------------------------------------------------------
+Memory values represent sampled process resident set size
+(RSS), not exact tensor allocation or total system memory.
+The additional peak RSS is the difference between the
+measured peak and the RSS immediately before inference.
+Sampling may miss very brief memory peaks.
+
+Results are based on one Sintel image pair and should not
+be generalized to all sequences without further evaluation.

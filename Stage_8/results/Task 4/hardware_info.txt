@@ -1,0 +1,17 @@
+STAGE 8 – TASK 4
+CPU Memory Profiling and Inference Resource Optimization
+======================================================================
+Operating system: Windows-10-10.0.19045-SP0
+Processor: Intel64 Family 6 Model 142 Stepping 9, GenuineIntel
+Logical CPU count: 4
+PyTorch version: 2.15.0+cpu
+Torchvision version: 0.29.2+cpu
+psutil version: 7.2.2
+CUDA available: False
+Execution device: cpu
+CPU threads: 4
+Resolution configurations: {'100_percent': 1.0, '75_percent': 0.75, '50_percent': 0.5}
+Recurrent updates: [4, 8, 12]
+Warm-up runs: 1
+Timed repetitions: 2
+Memory sampling interval: 0.01 seconds
