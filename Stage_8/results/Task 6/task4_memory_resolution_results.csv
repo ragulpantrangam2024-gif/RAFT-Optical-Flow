@@ -1,0 +1,4 @@
+resolution,updates,runtime_seconds,mean_epe,peak_rss_mb,additional_peak_rss_mb
+100%,12,9.325,0.121856,1028.19,298.78
+75%,12,5.09,0.157596,646.12,117.15
+50%,12,2.306,0.230871,497.0,34.42

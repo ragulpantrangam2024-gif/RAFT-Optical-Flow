@@ -1,0 +1,154 @@
+STAGE 8 – FINAL RESEARCH REPORT
+RAFT CPU PERFORMANCE, MEMORY AND TEMPORAL ANALYSIS
+============================================================================
+
+1. RESEARCH OBJECTIVE
+----------------------------------------------------------------------------
+Evaluate pretrained RAFT Large on CPU and investigate
+runtime, recurrent updates, resolution, memory consumption
+and temporal consistency.
+
+2. EXPERIMENTAL PLATFORM
+----------------------------------------------------------------------------
+Processor: Intel Core i5-7200U
+CPU: 2 cores / 4 logical processors
+Execution: CPU-only PyTorch
+PyTorch: 2.15.0+cpu
+Torchvision: 0.29.2+cpu
+Model: Torchvision RAFT Large
+Weights: C_T_SKHT_V2
+Parameters: 5,257,536
+Dataset: MPI-Sintel Training
+
+3. TASK 1 – CPU OPTIMIZATION
+----------------------------------------------------------------------------
+Thread experiment:
+1 thread: 14.253 seconds
+2 threads: 10.437 seconds
+4 threads: 9.670 seconds
+
+Four threads were the fastest tested configuration.
+
+Inference mode:
+torch.no_grad(): 9.665 seconds
+torch.inference_mode(): 9.289 seconds
+
+inference_mode provided a modest runtime improvement.
+
+4. TASK 2 – RECURRENT UPDATE ANALYSIS
+----------------------------------------------------------------------------
+ 1 updates | Runtime: 4.4490 s | Mean EPE: 0.254335 px
+ 2 updates | Runtime: 3.8255 s | Mean EPE: 0.174072 px
+ 4 updates | Runtime: 4.8666 s | Mean EPE: 0.137201 px
+ 6 updates | Runtime: 6.4183 s | Mean EPE: 0.126054 px
+ 8 updates | Runtime: 7.3780 s | Mean EPE: 0.123341 px
+12 updates | Runtime: 9.2697 s | Mean EPE: 0.121856 px
+
+Fastest tested update count: 2 updates
+Lowest EPE: 12 updates
+Eight updates provided a useful compromise in this experiment.
+
+5. TASK 3 – MULTI-SEQUENCE RESOLUTION BENCHMARK
+----------------------------------------------------------------------------
+100%  | Runtime: 9.9928 s | Weighted EPE: 1.077502 px
+75%   | Runtime: 5.4508 s | Weighted EPE: 1.263436 px
+50%   | Runtime: 2.6440 s | Weighted EPE: 2.297614 px
+
+75% resolution reduced runtime by approximately 45.5%
+relative to full resolution, with a weighted EPE increase of 17.3%.
+
+50% resolution reduced runtime by approximately 73.5%
+but increased weighted EPE by approximately 113.2%.
+
+6. TASK 4 – MEMORY PROFILING
+----------------------------------------------------------------------------
+RSS before model loading: 324.96 MB
+RSS after model loading: 363.46 MB
+RSS increase during loading: 38.50 MB
+
+100%  | Additional peak RSS: 298.78 MB | Runtime: 9.325 s
+75%   | Additional peak RSS: 117.15 MB | Runtime: 5.090 s
+50%   | Additional peak RSS: 34.42 MB | Runtime: 2.306 s
+
+Reducing resolution substantially reduced the measured
+additional peak process RSS.
+Memory values are sampled process RSS, not exact tensor memory.
+
+7. TASK 5 – TEMPORAL CONSISTENCY
+----------------------------------------------------------------------------
+Image pairs: 25
+Temporal comparisons: 20
+Mean pair EPE: 3.240647 px
+Median pair EPE: 0.809835 px
+Mean temporal change EPE: 4.557467 px
+
+Sequence-level results:
+alley_1      | Mean EPE: 0.133774 | Temporal change EPE: 0.133067
+ambush_2     | Mean EPE: 3.064964 | Temporal change EPE: 4.185097
+ambush_4     | Mean EPE: 12.113063 | Temporal change EPE: 17.236700
+bamboo_1     | Mean EPE: 0.191344 | Temporal change EPE: 0.195000
+market_2     | Mean EPE: 0.700091 | Temporal change EPE: 1.037471
+
+Most challenging selected sequence: ambush_4
+Most stable by pair-EPE standard deviation: alley_1
+
+8. FINAL OPTIMIZATION RECOMMENDATIONS
+----------------------------------------------------------------------------
+
+ACCURACY-ORIENTED CONFIGURATION
+- Full input resolution
+- 12 recurrent updates
+- Four CPU threads
+- torch.inference_mode()
+
+BALANCED CPU CONFIGURATION
+- 75% input resolution
+- 8 recurrent updates
+- Four CPU threads
+- torch.inference_mode()
+
+SPEED-ORIENTED CONFIGURATION
+- 50% input resolution
+- 2 or 4 recurrent updates, depending on accuracy needs
+- Four CPU threads
+- torch.inference_mode()
+
+These configurations are recommendations based on separate
+experiments. The combined configurations were not jointly
+benchmarked, so their exact runtime and accuracy are unknown.
+
+9. LIMITATIONS
+----------------------------------------------------------------------------
+- Experiments use selected Sintel training sequences.
+- Some tasks use different image pairs and evaluation scopes.
+- Runtime can vary with CPU load and system conditions.
+- Memory RSS sampling can miss short-lived peaks.
+- Temporal metrics are not a complete occlusion-aware benchmark.
+- Results are not official Sintel or KITTI test-server scores.
+
+10. FINAL CONCLUSION
+----------------------------------------------------------------------------
+Pretrained RAFT Large can produce highly accurate optical flow
+on CPU, but full-resolution inference has substantial runtime
+and memory requirements on this laptop.
+
+Input resolution is the strongest tested practical lever for
+reducing runtime and memory. Recurrent update count provides
+a further accuracy-runtime trade-off.
+
+The selected Sintel sequences show that performance varies
+substantially with scene content and motion difficulty.
+
+A balanced deployment should consider resolution, update count,
+available memory and the accuracy required by the application.
+
+11. SOURCE FILE VERIFICATION
+----------------------------------------------------------------------------
+Found: Task 1/benchmark_results.csv
+Found: Task 2/iteration_benchmark_results.csv
+Found: Task 3/resolution_aggregate_results.csv
+Found: Task 4/model_loading_memory.csv
+Found: Task 4/memory_benchmark_results.csv
+Found: Task 5/per_pair_temporal_results.csv
+Found: Task 5/temporal_flow_change_results.csv
+Found: Task 5/sequence_temporal_summary.csv

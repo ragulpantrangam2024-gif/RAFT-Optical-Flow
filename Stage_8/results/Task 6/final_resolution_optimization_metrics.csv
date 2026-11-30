@@ -1,0 +1,4 @@
+resolution,runtime_seconds,weighted_epe,runtime_saving_vs_full_percent,epe_increase_vs_full_percent,additional_peak_rss_mb,memory_saving_vs_full_percent
+100%,9.9928,1.077502,0.0,0.0,298.78,0.0
+75%,5.4508,1.263436,45.452725962693144,17.256023654712482,117.15,60.79054822946649
+50%,2.644,2.297614,73.54094948362821,113.23524225477075,34.42,88.47981792623335

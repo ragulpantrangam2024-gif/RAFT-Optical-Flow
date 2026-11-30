@@ -1,0 +1,4 @@
+resolution,scale,runtime_seconds,weighted_epe,weighted_median_epe
+100%,1.0,9.9928,1.077502,0.116139
+75%,0.75,5.4508,1.263436,0.160128
+50%,0.5,2.644,2.297614,0.266095
