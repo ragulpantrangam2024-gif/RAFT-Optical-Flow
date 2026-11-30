@@ -1,0 +1,2 @@
+image_pairs,sequences,total_valid_pixels,weighted_mean_epe,mean_pair_epe,occluded_pixels,weighted_occluded_mean_epe,non_occluded_pixels,weighted_non_occluded_mean_epe,mean_runtime_seconds
+50,10,22305136,1.7700640354767472,1.7787985497713088,1741255,8.198301014533738,20563881,1.2257503699643117,11.981207244005054
