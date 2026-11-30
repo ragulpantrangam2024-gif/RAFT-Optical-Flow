@@ -1,0 +1,27 @@
+Dataset: Sintel
+Device: cpu
+Input image shape: (436, 1024, 3)
+Feature map 1 shape: (1, 256, 55, 128)
+Feature map 2 shape: (1, 256, 55, 128)
+
+CORRELATION LOOKUP CONFIGURATION
+Correlation pyramid levels: 4
+Neighborhood radius: 4
+Neighborhood size: 9 x 9
+Values per level: 81
+Total lookup channels: 324
+
+LOOKUP OUTPUT
+Output shape: (1, 324, 55, 128)
+Mean: 1.68894386
+Standard deviation: 1.98525298
+Minimum: -0.61383909
+Maximum: 47.31242752
+Finite values: True
+
+NUMERICAL VALIDATION
+Zero-displacement center lookup compared with correlation diagonal.
+Maximum absolute difference: 0.0000286102
+
+Status: Multi-scale correlation lookup completed.
+Note: Feature encoder is randomly initialized.

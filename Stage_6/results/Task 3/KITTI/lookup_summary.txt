@@ -1,0 +1,27 @@
+Dataset: KITTI
+Device: cpu
+Input image shape: (375, 1242, 3)
+Feature map 1 shape: (1, 256, 47, 156)
+Feature map 2 shape: (1, 256, 47, 156)
+
+CORRELATION LOOKUP CONFIGURATION
+Correlation pyramid levels: 4
+Neighborhood radius: 4
+Neighborhood size: 9 x 9
+Values per level: 81
+Total lookup channels: 324
+
+LOOKUP OUTPUT
+Output shape: (1, 324, 47, 156)
+Mean: 1.46775317
+Standard deviation: 1.27790082
+Minimum: -0.23817804
+Maximum: 26.17958832
+Finite values: True
+
+NUMERICAL VALIDATION
+Zero-displacement center lookup compared with correlation diagonal.
+Maximum absolute difference: 0.0000505447
+
+Status: Multi-scale correlation lookup completed.
+Note: Feature encoder is randomly initialized.
