@@ -1,0 +1,92 @@
+STAGE 7 - TASK 6
+CROSS-DATASET BENCHMARKING AND FINAL RAFT ANALYSIS
+
+1. KITTI QUANTITATIVE BENCHMARK
+
+Evaluation:
+10 selected KITTI training image pairs.
+
+Best algorithm by weighted mean EPE:
+RAFT Large
+
+Weighted mean EPE:
+1.868378 pixels
+
+KITTI RAFT:
+Mean EPE = 1.868378 pixels
+
+Fl-all = 6.7752 percent
+
+
+2. SINTEL MATCHED-PAIR BENCHMARK
+
+Evaluation:
+One matched alley_1 frame pair.
+
+Best algorithm:
+RAFT Large
+
+Mean EPE:
+0.117667 pixels
+
+
+3. SINTEL MULTI-SEQUENCE RAFT EVALUATION
+
+Sequences:
+10
+
+Image pairs:
+50
+
+Valid pixels:
+22305136
+
+Weighted mean EPE:
+1.770064 pixels
+
+Mean pair EPE:
+1.778799 pixels
+
+Mean runtime:
+11.981 seconds
+
+
+4. OCCLUSION ANALYSIS
+
+Occluded EPE:
+8.198301 pixels
+
+Non-occluded EPE:
+1.225750 pixels
+
+Occlusion error ratio:
+6.688
+
+
+5. RESEARCH LIMITATIONS
+
+- KITTI results use ten selected training pairs, not the
+  official KITTI test-server benchmark.
+- The multi-sequence Sintel experiment uses ten selected
+  training sequences and five transitions per sequence.
+- The matched classical-vs-RAFT Sintel comparison uses
+  only one pair.
+- The multi-sequence Sintel experiment evaluates RAFT only.
+- Runtime measurements are from CPU inference and depend
+  on hardware and system load.
+- Results from different datasets should not be directly
+  interpreted as a controlled comparison of dataset difficulty.
+
+
+6. FINAL CONCLUSION
+
+The pretrained RAFT Large model achieved substantially
+lower endpoint error than the evaluated classical methods
+on the selected KITTI benchmark and the matched Sintel pair.
+
+The multi-sequence Sintel evaluation showed that RAFT
+performance varies by scene and that occluded regions
+remain challenging.
+
+RAFT provides strong accuracy at a considerably higher
+CPU inference cost than the classical methods.

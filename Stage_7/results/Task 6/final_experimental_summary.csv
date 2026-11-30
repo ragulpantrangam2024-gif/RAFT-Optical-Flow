@@ -1,0 +1,2 @@
+KITTI_pairs,KITTI_best_algorithm,KITTI_best_mean_EPE,Sintel_matched_pairs,Sintel_matched_best_algorithm,Sintel_matched_best_mean_EPE,Sintel_sequences,Sintel_50_pair_count,Sintel_weighted_mean_EPE,Sintel_mean_pair_EPE,Sintel_mean_runtime_seconds,Sintel_occluded_mean_EPE,Sintel_non_occluded_mean_EPE,Sintel_occlusion_error_ratio
+10,RAFT Large,1.868378,1,RAFT Large,0.117667,10,50,1.7700640354767472,1.7787985497713088,11.981207244005054,8.198301014533738,1.2257503699643115,6.688393669236614

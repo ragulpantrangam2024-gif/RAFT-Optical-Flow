@@ -1,0 +1,11 @@
+algorithm,mean_epe,fl_all_percent,runtime_seconds,dataset,evaluation
+Farneback,32.812877,64.0789,0.274,KITTI,10 selected pairs
+Horn-Schunck,45.335139,96.877,2.139,KITTI,10 selected pairs
+TV-L1,40.408578,81.5291,34.376,KITTI,10 selected pairs
+DIS Medium,21.499346,43.107,0.092,KITTI,10 selected pairs
+RAFT Large,1.868378,6.7752,11.264,KITTI,10 selected pairs
+Farneback,1.044189,,0.139904,MPI-Sintel,One matched alley_1 pair
+Horn-Schunck,2.747978,,1.428085,MPI-Sintel,One matched alley_1 pair
+TV-L1,0.320577,,3.318036,MPI-Sintel,One matched alley_1 pair
+DIS Medium,0.292943,,0.06671,MPI-Sintel,One matched alley_1 pair
+RAFT Large,0.117667,,11.569758,MPI-Sintel,One matched alley_1 pair
