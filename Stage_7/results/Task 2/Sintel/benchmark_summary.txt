@@ -1,0 +1,21 @@
+STAGE 7 - TASK 2: Sintel BENCHMARK
+=======================================================
+Image resolution: 1024 x 436
+Valid GT pixels: 446403
+
+DENSE ALGORITHM RESULTS
+Farneback: Mean EPE=1.044189, Median EPE=0.264436, Runtime=0.139904s
+Horn_Schunck: Mean EPE=2.747978, Median EPE=1.521691, Runtime=1.428085s
+TV_L1: Mean EPE=0.320577, Median EPE=0.072192, Runtime=3.318036s
+DIS: Mean EPE=0.292943, Median EPE=0.076023, Runtime=0.066710s
+RAFT_Large: Mean EPE=0.117667, Median EPE=0.037675, Runtime=11.569758s
+
+SPARSE LUCAS-KANADE RESULTS
+Tracked points: 1000
+Valid tracked points: 1000
+Mean EPE: 0.573938
+Median EPE: 0.038970
+Runtime: 0.032506s
+
+NOTE: Lucas-Kanade is evaluated only at valid tracked points.
+Dense algorithms are evaluated over the common valid GT mask.

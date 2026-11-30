@@ -1,0 +1,2 @@
+tracked_points,valid_tracked_points,mean_epe,median_epe,epe_lt_1_percent,epe_lt_3_percent,epe_lt_5_percent,algorithm,runtime_seconds
+1000,98,60.57623291015625,1.1842265129089355,42.857142857142854,64.28571428571429,65.3061224489796,Lucas_Kanade_sparse,0.03520759998355061

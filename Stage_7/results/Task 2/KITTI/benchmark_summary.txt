@@ -1,0 +1,21 @@
+STAGE 7 - TASK 2: KITTI BENCHMARK
+=======================================================
+Image resolution: 1242 x 375
+Valid GT pixels: 88975
+
+DENSE ALGORITHM RESULTS
+Farneback: Mean EPE=50.468403, Median EPE=29.223944, Runtime=0.149957s
+Horn_Schunck: Mean EPE=55.739601, Median EPE=40.135658, Runtime=1.614629s
+TV_L1: Mean EPE=52.845821, Median EPE=34.997490, Runtime=40.811617s
+DIS: Mean EPE=31.148335, Median EPE=9.448740, Runtime=0.077894s
+RAFT_Large: Mean EPE=1.709582, Median EPE=0.638030, Runtime=12.279100s
+
+SPARSE LUCAS-KANADE RESULTS
+Tracked points: 1000
+Valid tracked points: 98
+Mean EPE: 60.576233
+Median EPE: 1.184227
+Runtime: 0.035208s
+
+NOTE: Lucas-Kanade is evaluated only at valid tracked points.
+Dense algorithms are evaluated over the common valid GT mask.
