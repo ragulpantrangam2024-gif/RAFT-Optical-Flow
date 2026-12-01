@@ -18,8 +18,4 @@ A research-oriented computer vision project exploring optical flow, classical mo
 - Matplotlib
 - PyTorch
 
-## Project Status
-
-Currently setting up the repository and beginning Stage 1: Optical Flow Fundamentals.
-
 **Research paper:** [RAFT: Recurrent All-Pairs Field Transforms for Optical Flow](https://arxiv.org/abs/2003.12039)
